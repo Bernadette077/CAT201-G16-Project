@@ -2,7 +2,7 @@
 <div align="center">
   <img alt="Laundry Service" height="300px" src="https://img.freepik.com/premium-vector/laundry-service-illustration-flat-design_98292-22156.jpg?w=2000">
   
-  <h1>Laundromat Booking System</h1>
+  <h1>Laundromat Booking System (CAT201 Project)</h1>
   <p>The Laundromat Booking System project is designed to aid in the digitalization of laundromat booking.
 We chose SDG 11 because it aligns with the core objective of our system: improving urban living through effective, sustainable solutions. 
 
