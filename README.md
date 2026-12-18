@@ -91,6 +91,7 @@ By digitizing key processes like reservations, cancellations, and feedback, our 
     - Stores and manages bookings, cancellations, booking history, and feedback directly in memory (application state) using Java classes and collections while the app is running
     - Shares live data across JavaFX controllers and screens during the active session without requiring an external database
     - Resets session data when the application closes, making persistent database or file storage a natural follow-up enhancement
+
 ---
 
 ## 📊 Future Enhancements
@@ -99,5 +100,39 @@ By digitizing key processes like reservations, cancellations, and feedback, our 
 - **`Admin Panel`**: Add functionality for laundromat owners to manage and view customer bookings.
 - **`Mobile Optimization`**: Make the system responsive for mobile devices for better accessibility.
 
+---
 
+## 🚀 Installation & Setup
+
+**`Prerequisites`**
+  - **Java 17** (JDK 17) installed and configured in your environment
+- **Apache Maven** installed (or an IDE with Maven support such as **Apache NetBeans** or **IntelliJ IDEA**)
+
+
+`Step 1: Clone the Repository`
+  ```bash
+    git clone [https://github.com/Bernadette077/CAT201-G16-Project.git]
+    cd CAT201-G16-Project/cat201
+  ```
+
+`Step 2: Create Maven 'setting.xml' file`
+  - Open your terminal (VS Code for Windows, or Terminal on Linux/macOS)
+- Create the 'm2.' folder and a minimal 'settings.xml' file:
+
+```bash
+#VS Code (Terminal) / Windows Powershell
+New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.m2" | Out-Null
+'<settings></settings>' | Set-Content -Path "$env:USERPROFILE\.m2\settings.xml" -Encoding UTF8
+```
+
+```bash
+#macOS/Linux
+mkdir -p ~/.m2 && echo '<settings></settings>' > ~/.m2/settings.xml
+```
+
+`Step 3: Run via Maven CLI`
+
+```bash
+mvn javafx:run
+```
 
