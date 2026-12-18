@@ -88,7 +88,9 @@ By digitizing key processes like reservations, cancellations, and feedback, our 
    - JavaFX uses event listeners `(setOnAction, setOnMouseClicked)` to capture user interactions with UI
   
 5. **`Data Management`**:
-
+    - Stores and manages bookings, cancellations, booking history, and feedback directly in memory (application state) using Java classes and collections while the app is running
+    - Shares live data across JavaFX controllers and screens during the active session without requiring an external database
+    - Resets session data when the application closes, making persistent database or file storage a natural follow-up enhancement
 ---
 
 ## 📊 Future Enhancements
