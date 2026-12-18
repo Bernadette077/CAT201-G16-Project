@@ -9,12 +9,6 @@ We chose SDG 11 because it aligns with the core objective of our system: improvi
 By digitizing key processes like reservations, cancellations, and feedback, our app aims to make laundry services easier and better for both customers and laundromat owners. Ultimately, this system promotes the creation of resilient and sustainable urban communities.</p>
 </div>
 
-
-
-
-
-
-
 ## 🛠️ System Modules
 
 #### 1. **Sign-In Page**
@@ -106,7 +100,7 @@ By digitizing key processes like reservations, cancellations, and feedback, our 
 
 **`Prerequisites`**
   - **Java 17** (JDK 17) installed and configured in your environment
-- **Apache Maven** installed (or an IDE with Maven support such as **Apache NetBeans** or **IntelliJ IDEA**)
+  - **Apache Maven** installed (or an IDE with Maven support such as **Apache NetBeans** or **IntelliJ IDEA**)
 
 
 `Step 1: Clone the Repository`
@@ -117,22 +111,22 @@ By digitizing key processes like reservations, cancellations, and feedback, our 
 
 `Step 2: Create Maven 'setting.xml' file`
   - Open your terminal (VS Code for Windows, or Terminal on Linux/macOS)
-- Create the 'm2.' folder and a minimal 'settings.xml' file:
+  - Create the '.m2' folder and a minimal 'settings.xml' file:
 
 ```bash
-#VS Code (Terminal) / Windows Powershell
-New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.m2" | Out-Null
-'<settings></settings>' | Set-Content -Path "$env:USERPROFILE\.m2\settings.xml" -Encoding UTF8
+  #VS Code (Terminal) / Windows Powershell
+  New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.m2" | Out-Null
+  '<settings></settings>' | Set-Content -Path "$env:USERPROFILE\.m2\settings.xml" -Encoding UTF8
 ```
 
 ```bash
-#macOS/Linux
-mkdir -p ~/.m2 && echo '<settings></settings>' > ~/.m2/settings.xml
+  #macOS/Linux
+  mkdir -p ~/.m2 && echo '<settings></settings>' > ~/.m2/settings.xml
 ```
 
 `Step 3: Run via Maven CLI`
 
 ```bash
-mvn javafx:run
+  mvn javafx:run
 ```
 
